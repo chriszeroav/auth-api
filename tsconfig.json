@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    /* Lenguaje y entorno */
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext", // ← Cambio clave
+    "moduleResolution": "NodeNext", // ← Añadir
+
+    /* Rutas y salida */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Interoperabilidad */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+
+    /* Chequeos estrictos */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+
+    /* Otros */
+    "skipLibCheck": true,
+    "declaration": false,
+    "sourceMap": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist", "src/**/*.test.ts"]
+}
